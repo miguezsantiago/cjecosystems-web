@@ -12,27 +12,30 @@ Static HTML/CSS (multiple plain `.html` pages, no build step), deployed on Netli
 
 ## Users
 
-Two primary audiences, served by the same site:
+**Primary audience (pending Santi's confirmation, branch `narrativa-cliente-ideal`):** owners and founders in Mexico of companies that already have revenue and want to grow, professionalize operations or raise capital. Strategy and management consulting is the front door. Capital structuring and Studio (building / professionalizing the business) join when the project needs them.
 
-1. **Clients** — founders and small/mid-size companies (mainly Mexico/LatAm) that need strategy, financial models, project finance, PMO, fundraising structure or incubation, and cannot afford or do not want a traditional multi-layer consulting team.
-2. **Investors** — people evaluating participation in the equity of ecosystem projects (e.g. ROCCA). They need to understand the model, the partners' credibility and the project data before making contact.
+The site is no longer written for two equal audiences. An investor path is not on the public site (regulatory caution; do not re-add without Michael Greenblatt's confirmation with the CNBV).
 
 ## Product Purpose
 
-Conjunction Ecosystems (CJE) is a consulting, venture capital and incubation firm founded by Gustavo Reboredo. The site's job is to make a new firm read as institutional and trustworthy — at the level of large consulting firms — while explaining a model that is different from theirs. Success: qualified clients and investors reach out (`hi@cjecosystems.com` / contact form), and the partner can point people to the site without it looking amateur (his own words: the current one-page "transmite imagen amateur").
+Conjunction Ecosystems (CJE) is a senior-partner consulting firm in Mexico City, with complementary lines in capital structuring and in building or professionalizing a business already in motion. The site's job is to make a young firm read as institutional and trustworthy, and to make a qualified owner or founder recognize themselves as the client. Success: those clients reach out (`hi@cjecosystems.com` / contact form), and the partners can share the link without it looking amateur.
 
 ## Positioning
 
-A senior partner powered by AI plus a network of specialists activated project by project, instead of the partner → manager → senior → analysts pyramid. Measured in weeks, not months. Compensation is a maintenance fee that covers costs plus equity/upside in the client's project — "No cobramos por las horas. Ganamos cuando tú ganas." Three lines feed one ecosystem: **Conjunction Strategy** (strategy & management consulting), **Conjunction Capital** (venture capital), **Conjunction Studio** (incubator). Clients are connected to each other when useful (compounding network).
+Headline in use on this branch: **"Estrategia para empresas que ya están en marcha."** Tagline: "Consultoría de socios para empresas que ya están en marcha."
 
-Core concept requested by the partner for the new home: **fusing the AI era with consulting**.
+Senior partners lead every project end to end, with a network of specialists that activates only when needed — instead of the partner → manager → senior → analysts pyramid. Consulting is first. Capital structuring and Studio (building / professionalizing the business; not "from idea") join when they add value. Fees are set case by case (fee, shared profits, equity, or a mix); the firm does not bill by the hour.
+
+Do not use "incubator / from idea" as public entry copy, and do not mention AI literally in new copy until Gustavo agrees a concrete example. The visual orbit in the model diagram no longer carries an "IA" label; the ring itself is unchanged, pending that decision.
+
+Historical note: the original partner brief asked to "fuse the AI era with consulting." That remains an open wording decision, not current home copy.
 
 ## Operating Context
 
 - Bilingual site, ES (primary, Mexican Spanish, "tú") and EN.
 - Visitors arrive mostly from direct referral (partner sharing the link, LinkedIn).
-- Project detail views carry investor-facing data and an "Invertir — próximamente" call to action.
-- A client/partner platform (live project collaboration, specialist selection, AI tools, project and equity tracking) is announced as *coming soon*; it does not exist yet.
+- Investment offers and investor CTAs stay off the site until Michael Greenblatt confirms the position with the CNBV.
+- A client/partner platform was removed from the public site and should not be re-announced as *coming soon* without a new decision.
 
 ## Capabilities and Constraints
 
@@ -73,7 +76,7 @@ All from the current live site (`cjecosystems.com`); reuse, do not embellish.
 
 1. **Institutional trust for a young firm.** Every page must read as a serious firm; credibility comes from the partners, the network and real projects, never from invented scale.
 2. **Show the model, not just the services.** The AI + senior partner + on-demand network + equity alignment is the differentiator; it should be understood in seconds.
-3. **Two doors, one site.** Clients and investors each find their path (work with us / participate in projects) without the other feeling like an afterthought.
+3. **One door.** The site speaks first to owners and founders of companies already in operation. Do not reopen an investor door without legal confirmation.
 4. **Honest about what's next.** Platform and investment features are announced as upcoming, clearly; undefined sections (CPC, Laboraz) wait for the partner's definition.
 5. **Editable by the owner.** Plain files, no build tooling, content structured so non-developers can update bios, projects and translations.
 
@@ -132,3 +135,14 @@ Source: two internal decks, "Partner Briefing · Nov 12, 2026" and "Investor Pre
 - Hamish's years as a diplomat differ between sources (seven in the deck, "nearly a decade" in his LinkedIn text), so the site now says "former Australian diplomat" with no number.
 - Patricio's LinkedIn URL. A "fees + revenue share" and "revenue share only" model exists in the decks; the site keeps Gustavo's four collaboration models.
 - A possible fourth line (modernizing established companies) is under evaluation; not on the site.
+
+## Narrative pass (2026-11-27, branch `narrativa-cliente-ideal`)
+
+Source: `/workspace/conjunction/propuesta-narrativa.md`. Applied on a local branch only; not pushed, no PR, not in production. Pending Santi's (and, where noted, Gustavo's) approval:
+
+1. Confirm ideal client A (owners/founders in Mexico who already have revenue).
+2. Confirm the headline, or choose the more direct alternative.
+3. Confirm retiring "incubator / from idea" from Studio's public copy, and the form label change.
+4. Confirm keeping AI out of new copy until a concrete example is agreed.
+
+Home order is now: hero → who it's for → what we do → how we work → projects → team → purpose line → contact. Hype Productions still has no confirmed CJE line (visible placeholder: "Por confirmar").
