@@ -145,4 +145,12 @@ Source: `/workspace/conjunction/propuesta-narrativa.md`. Applied on a local bran
 3. Confirm retiring "incubator / from idea" from Studio's public copy, and the form label change.
 4. Confirm keeping AI out of new copy until a concrete example is agreed.
 
-Home order is now: hero → who it's for → what we do → how we work → projects → team → purpose line → contact. Hype Productions still has no confirmed CJE line (visible placeholder: "Por confirmar").
+Home order is now: hero → who it's for → what we do → how we work → team → purpose line → contact.
+
+## Projects removed from the public site (2026-12-02, branch `narrativa-cliente-ideal`)
+
+Gustavo asked Santi to take the projects CJE has worked on off cjecosystems.com. Applied on this local branch only; not pushed, no PR.
+
+Removed from the published `site/`: the `#proyectos` section and its cards, nav and footer links, i18n strings, project CSS/JS, and all files in `site/assets/img/projects/` (ROCCA, B•Joung Hair Studio, Hype Productions, Bamboo Global, Tropical Trash, Live-Act, plus Estudio Carroll assets). The Studio panel no longer uses a Tropical Trash photo. Megha Kraft's bio no longer names Tropical Trash (The Creative Hotline, a listed partner company, stays).
+
+Do not re-add client names, logos, case studies or a projects grid without a new go-ahead from Gustavo. Generic wording about working "proyecto por proyecto" (the operating model, no named clients) was left in place.
